@@ -6,7 +6,7 @@
 
 I build design systems and developer tooling for iOS. The design system I architected for a global client is used by 100+ developers — the theming and token frameworks below came out of that work.
 
-### Open sourced frameworks
+### Frameworks I built
 
 <table>
   <tr>
@@ -65,7 +65,7 @@ How I think about shipping the packages above:
 
 ### Community
 
-Co-author of a [weekly newsletter](https://ios-newsletter.snappmobile.io/archive.html) with everything worth reading in iOS:
+Co-author of a [weekly newsletter](https://ios-newsletter.snappmobile.io/archive.html) with everything worth reading in iOS — 100+ issues since launch, still curating it voluntarily:
 
 [<img src="https://img.shields.io/badge/Subscribe%20to%20newsletter-452BE9?style=for-the-badge&logoColor=white&labelColor=452be9" alt="Subscribe">](https://ios-newsletter.snappmobile.io/subscribe.html)
 
