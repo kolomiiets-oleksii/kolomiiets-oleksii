@@ -4,7 +4,7 @@
 **`Theming & Tokens Explorer`**
 **`Open Source Contributor`**
 
-I do like SwiftUI and its API a lot - so much that I built a design system for a client with passion. This passion has kept me exploring the topic for a few years. My teammates got excited about it as well, so we ended up exploring theming and tokens and publishing some frameworks.
+I build design systems and developer tooling for iOS. The design system I architected for a global client is used by 100+ developers — the theming and token frameworks below came out of that work.
 
 ### Open sourced frameworks
 
@@ -55,7 +55,7 @@ I do like SwiftUI and its API a lot - so much that I built a design system for a
 |:--|:--|
 | <strong><a href="https://github.com/Snapp-Mobile/SwiftFormatLintPlugin">SwiftFormatLintPlugin</a></strong> <a href="https://github.com/Snapp-Mobile/SwiftFormatLintPlugin/releases"><img src="https://img.shields.io/github/v/release/Snapp-Mobile/SwiftFormatLintPlugin?style=flat-square" alt="Release"></a> | SPM plugin for swift-format linting and auto-formatting, with Xcode support |      
 
-### Comunity 
+### Community 
 
 Helping to publish [weekly newsletter](https://ios-newsletter.snappmobile.io/archive.html) with all the stuff that's worth to read:
 
