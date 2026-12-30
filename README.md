@@ -19,6 +19,17 @@ I build design systems and developer tooling for iOS. The design system I archit
       <a href="https://github.com/oleksiikolomiietssnapp/MediaBridge/releases"><img src="https://img.shields.io/github/v/release/oleksiikolomiietssnapp/MediaBridge?style=flat-square" alt="Release"></a>
     </td>
     <td width="96" valign="top">
+      <img src="https://raw.githubusercontent.com/kolomiiets-oleksii/MediaBridgeMac/main/Sources/MediaBridgeMac/MediaBridgeMac.docc/Resources/logo%402x.png" width="96">
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/kolomiiets-oleksii/MediaBridgeMac">MediaBridgeMac</a></strong><br/>
+      The music library on macOS<br/>
+      <a href="https://github.com/kolomiiets-oleksii/MediaBridgeMac/releases"><img src="https://img.shields.io/github/v/release/kolomiiets-oleksii/MediaBridgeMac?style=flat-square" alt="Release"></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="96" valign="top">
       <img src="https://raw.githubusercontent.com/Snapp-Mobile/SnappTheming/main/Sources/SnappTheming/SnappTheming.docc/Resources/logo%402x.png" width="96">
     </td>
     <td valign="top">
@@ -26,9 +37,6 @@ I build design systems and developer tooling for iOS. The design system I archit
       Instant design theme switch <br/>
       <a href="https://github.com/Snapp-Mobile/SnappTheming/releases"><img src="https://img.shields.io/github/v/release/Snapp-Mobile/SnappTheming?style=flat-square" alt="Release"></a>
     </td>
-  </tr>
-
-  <tr>
     <td width="96" valign="top">
       <img src="https://raw.githubusercontent.com/Snapp-Mobile/SnappThemingSVGSupport/main/Sources/SnappThemingSVGSupport/SnappThemingSVGSupport.docc/Resources/logo_svg.png" width="96">
     </td>
@@ -37,6 +45,9 @@ I build design systems and developer tooling for iOS. The design system I archit
       Enables SVG in SnappTheming <br/>
       <a href="https://github.com/Snapp-Mobile/SnappThemingSVGSupport/releases"><img src="https://img.shields.io/github/v/release/Snapp-Mobile/SnappThemingSVGSupport?style=flat-square" alt="Release"></a>
     </td>
+  </tr>
+
+  <tr>
     <td width="96" valign="top">
       <img src="https://raw.githubusercontent.com/Snapp-Mobile/SnappDesignTokens/main/Sources/SnappDesignTokens/SnappDesignTokens.docc/Resources/logo_tokens.png" width="96">
     </td>
